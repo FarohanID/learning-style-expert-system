@@ -1,0 +1,14 @@
+# Database configuration
+config.php
+connection.php
+database_helper.php
+.env
+
+# Temporary & Log files
+*.log
+tmp/
+cache/
+
+# OS files
+.DS_Store
+Thumbs.db
